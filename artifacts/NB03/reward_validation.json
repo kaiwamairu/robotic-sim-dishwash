@@ -1,0 +1,15 @@
+{
+  "n_episodes": 10,
+  "total_steps": 2000,
+  "mean": -0.012879385525244287,
+  "std": 0.004162602233467527,
+  "min": -0.029218392446637154,
+  "max": 0.0006761198746971786,
+  "nonzero_pct": 100.0,
+  "positive_pct": 0.1,
+  "termination_counts": {
+    "success": 0,
+    "fall": 0,
+    "timeout": 0
+  }
+}

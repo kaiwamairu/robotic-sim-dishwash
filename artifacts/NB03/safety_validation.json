@@ -1,0 +1,8 @@
+{
+  "fall_detection_available": false,
+  "standing_detection_available": false,
+  "fall_terminates_episode": false,
+  "total_falls": 0,
+  "total_successes": 0,
+  "total_timeouts": 0
+}

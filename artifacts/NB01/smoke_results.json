@@ -1,0 +1,20 @@
+{
+  "apple": {
+    "steps_completed": 50,
+    "mean_reward": -0.01152223533950746,
+    "std_reward": 0.004181586301450885,
+    "min_reward": -0.019658951088786125,
+    "max_reward": -0.0021388784516602755,
+    "terminated": 0,
+    "truncated": 0
+  },
+  "dishwipe": {
+    "steps_completed": 50,
+    "mean_reward": -0.006134617561474443,
+    "std_reward": 0.001451668289351844,
+    "min_reward": -0.00955374725162983,
+    "max_reward": -0.002845496404916048,
+    "terminated": 0,
+    "truncated": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "env_id": "UnitreeG1DishWipeFullBody-v1",
+  "obs_shape": [
+    168
+  ],
+  "act_shape": [
+    25
+  ],
+  "robot_uid": "unitree_g1",
+  "dof": 25,
+  "root_type": "free-floating"
+}
